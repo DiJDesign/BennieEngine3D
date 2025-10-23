@@ -1,0 +1,38 @@
+[
+{
+  "directory": "/home/cindy/devprojs/BennieEngine3D/build",
+  "command": "/usr/bin/c++  -I/home/cindy/devprojs/BennieEngine3D/include -isystem /usr/include/SDL2 -std=gnu++20 -o CMakeFiles/BennieEngine3D.dir/src/core/Engine.cpp.o -c /home/cindy/devprojs/BennieEngine3D/src/core/Engine.cpp",
+  "file": "/home/cindy/devprojs/BennieEngine3D/src/core/Engine.cpp",
+  "output": "CMakeFiles/BennieEngine3D.dir/src/core/Engine.cpp.o"
+},
+{
+  "directory": "/home/cindy/devprojs/BennieEngine3D/build",
+  "command": "/usr/bin/c++  -I/home/cindy/devprojs/BennieEngine3D/include -isystem /usr/include/SDL2 -std=gnu++20 -o CMakeFiles/BennieEngine3D.dir/src/core/Window.cpp.o -c /home/cindy/devprojs/BennieEngine3D/src/core/Window.cpp",
+  "file": "/home/cindy/devprojs/BennieEngine3D/src/core/Window.cpp",
+  "output": "CMakeFiles/BennieEngine3D.dir/src/core/Window.cpp.o"
+},
+{
+  "directory": "/home/cindy/devprojs/BennieEngine3D/build",
+  "command": "/usr/bin/c++  -I/home/cindy/devprojs/BennieEngine3D/include -isystem /usr/include/SDL2 -std=gnu++20 -o CMakeFiles/BennieEngine3D.dir/src/graphics/Renderer.cpp.o -c /home/cindy/devprojs/BennieEngine3D/src/graphics/Renderer.cpp",
+  "file": "/home/cindy/devprojs/BennieEngine3D/src/graphics/Renderer.cpp",
+  "output": "CMakeFiles/BennieEngine3D.dir/src/graphics/Renderer.cpp.o"
+},
+{
+  "directory": "/home/cindy/devprojs/BennieEngine3D/build",
+  "command": "/usr/bin/c++  -I/home/cindy/devprojs/BennieEngine3D/include -isystem /usr/include/SDL2 -std=gnu++20 -o CMakeFiles/BennieEngine3D.dir/src/graphics/Shader.cpp.o -c /home/cindy/devprojs/BennieEngine3D/src/graphics/Shader.cpp",
+  "file": "/home/cindy/devprojs/BennieEngine3D/src/graphics/Shader.cpp",
+  "output": "CMakeFiles/BennieEngine3D.dir/src/graphics/Shader.cpp.o"
+},
+{
+  "directory": "/home/cindy/devprojs/BennieEngine3D/build",
+  "command": "/usr/bin/c++  -I/home/cindy/devprojs/BennieEngine3D/include -isystem /usr/include/SDL2 -std=gnu++20 -o CMakeFiles/BennieEngine3D.dir/src/graphics/Shapes/2D/Triangle2D.cpp.o -c /home/cindy/devprojs/BennieEngine3D/src/graphics/Shapes/2D/Triangle2D.cpp",
+  "file": "/home/cindy/devprojs/BennieEngine3D/src/graphics/Shapes/2D/Triangle2D.cpp",
+  "output": "CMakeFiles/BennieEngine3D.dir/src/graphics/Shapes/2D/Triangle2D.cpp.o"
+},
+{
+  "directory": "/home/cindy/devprojs/BennieEngine3D/build",
+  "command": "/usr/bin/c++  -I/home/cindy/devprojs/BennieEngine3D/include -isystem /usr/include/SDL2 -std=gnu++20 -o CMakeFiles/BennieEngine3D.dir/src/main.cpp.o -c /home/cindy/devprojs/BennieEngine3D/src/main.cpp",
+  "file": "/home/cindy/devprojs/BennieEngine3D/src/main.cpp",
+  "output": "CMakeFiles/BennieEngine3D.dir/src/main.cpp.o"
+}
+]
