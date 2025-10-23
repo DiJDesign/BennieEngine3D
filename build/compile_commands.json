@@ -31,6 +31,12 @@
 },
 {
   "directory": "/home/cindy/devprojs/BennieEngine3D/build",
+  "command": "/usr/bin/c++  -I/home/cindy/devprojs/BennieEngine3D/include -isystem /usr/include/SDL2 -std=gnu++20 -o CMakeFiles/BennieEngine3D.dir/src/graphics/Camera2D.cpp.o -c /home/cindy/devprojs/BennieEngine3D/src/graphics/Camera2D.cpp",
+  "file": "/home/cindy/devprojs/BennieEngine3D/src/graphics/Camera2D.cpp",
+  "output": "CMakeFiles/BennieEngine3D.dir/src/graphics/Camera2D.cpp.o"
+},
+{
+  "directory": "/home/cindy/devprojs/BennieEngine3D/build",
   "command": "/usr/bin/c++  -I/home/cindy/devprojs/BennieEngine3D/include -isystem /usr/include/SDL2 -std=gnu++20 -o CMakeFiles/BennieEngine3D.dir/src/graphics/Renderer.cpp.o -c /home/cindy/devprojs/BennieEngine3D/src/graphics/Renderer.cpp",
   "file": "/home/cindy/devprojs/BennieEngine3D/src/graphics/Renderer.cpp",
   "output": "CMakeFiles/BennieEngine3D.dir/src/graphics/Renderer.cpp.o"
@@ -40,6 +46,24 @@
   "command": "/usr/bin/c++  -I/home/cindy/devprojs/BennieEngine3D/include -isystem /usr/include/SDL2 -std=gnu++20 -o CMakeFiles/BennieEngine3D.dir/src/graphics/Shader.cpp.o -c /home/cindy/devprojs/BennieEngine3D/src/graphics/Shader.cpp",
   "file": "/home/cindy/devprojs/BennieEngine3D/src/graphics/Shader.cpp",
   "output": "CMakeFiles/BennieEngine3D.dir/src/graphics/Shader.cpp.o"
+},
+{
+  "directory": "/home/cindy/devprojs/BennieEngine3D/build",
+  "command": "/usr/bin/c++  -I/home/cindy/devprojs/BennieEngine3D/include -isystem /usr/include/SDL2 -std=gnu++20 -o CMakeFiles/BennieEngine3D.dir/src/graphics/Shapes/2D/Circle2D.cpp.o -c /home/cindy/devprojs/BennieEngine3D/src/graphics/Shapes/2D/Circle2D.cpp",
+  "file": "/home/cindy/devprojs/BennieEngine3D/src/graphics/Shapes/2D/Circle2D.cpp",
+  "output": "CMakeFiles/BennieEngine3D.dir/src/graphics/Shapes/2D/Circle2D.cpp.o"
+},
+{
+  "directory": "/home/cindy/devprojs/BennieEngine3D/build",
+  "command": "/usr/bin/c++  -I/home/cindy/devprojs/BennieEngine3D/include -isystem /usr/include/SDL2 -std=gnu++20 -o CMakeFiles/BennieEngine3D.dir/src/graphics/Shapes/2D/Polygon2D.cpp.o -c /home/cindy/devprojs/BennieEngine3D/src/graphics/Shapes/2D/Polygon2D.cpp",
+  "file": "/home/cindy/devprojs/BennieEngine3D/src/graphics/Shapes/2D/Polygon2D.cpp",
+  "output": "CMakeFiles/BennieEngine3D.dir/src/graphics/Shapes/2D/Polygon2D.cpp.o"
+},
+{
+  "directory": "/home/cindy/devprojs/BennieEngine3D/build",
+  "command": "/usr/bin/c++  -I/home/cindy/devprojs/BennieEngine3D/include -isystem /usr/include/SDL2 -std=gnu++20 -o CMakeFiles/BennieEngine3D.dir/src/graphics/Shapes/2D/Quad2D.cpp.o -c /home/cindy/devprojs/BennieEngine3D/src/graphics/Shapes/2D/Quad2D.cpp",
+  "file": "/home/cindy/devprojs/BennieEngine3D/src/graphics/Shapes/2D/Quad2D.cpp",
+  "output": "CMakeFiles/BennieEngine3D.dir/src/graphics/Shapes/2D/Quad2D.cpp.o"
 },
 {
   "directory": "/home/cindy/devprojs/BennieEngine3D/build",

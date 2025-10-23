@@ -7,8 +7,12 @@ BennieEngine3D: \
   CMakeFiles/BennieEngine3D.dir/src/core/Scene.cpp.o \
   CMakeFiles/BennieEngine3D.dir/src/core/Window.cpp.o \
   CMakeFiles/BennieEngine3D.dir/src/core/utils/Logger.cpp.o \
+  CMakeFiles/BennieEngine3D.dir/src/graphics/Camera2D.cpp.o \
   CMakeFiles/BennieEngine3D.dir/src/graphics/Renderer.cpp.o \
   CMakeFiles/BennieEngine3D.dir/src/graphics/Shader.cpp.o \
+  CMakeFiles/BennieEngine3D.dir/src/graphics/Shapes/2D/Circle2D.cpp.o \
+  CMakeFiles/BennieEngine3D.dir/src/graphics/Shapes/2D/Polygon2D.cpp.o \
+  CMakeFiles/BennieEngine3D.dir/src/graphics/Shapes/2D/Quad2D.cpp.o \
   CMakeFiles/BennieEngine3D.dir/src/graphics/Shapes/2D/Triangle2D.cpp.o \
   CMakeFiles/BennieEngine3D.dir/src/graphics/Shapes/ShapeRegistry.cpp.o \
   CMakeFiles/BennieEngine3D.dir/src/main.cpp.o \
@@ -77,9 +81,17 @@ CMakeFiles/BennieEngine3D.dir/src/core/Window.cpp.o:
 
 CMakeFiles/BennieEngine3D.dir/src/core/utils/Logger.cpp.o:
 
+CMakeFiles/BennieEngine3D.dir/src/graphics/Camera2D.cpp.o:
+
 CMakeFiles/BennieEngine3D.dir/src/graphics/Renderer.cpp.o:
 
 CMakeFiles/BennieEngine3D.dir/src/graphics/Shader.cpp.o:
+
+CMakeFiles/BennieEngine3D.dir/src/graphics/Shapes/2D/Circle2D.cpp.o:
+
+CMakeFiles/BennieEngine3D.dir/src/graphics/Shapes/2D/Polygon2D.cpp.o:
+
+CMakeFiles/BennieEngine3D.dir/src/graphics/Shapes/2D/Quad2D.cpp.o:
 
 CMakeFiles/BennieEngine3D.dir/src/graphics/Shapes/2D/Triangle2D.cpp.o:
 

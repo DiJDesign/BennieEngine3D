@@ -2,10 +2,6 @@
 #include <unordered_map>
 #include <memory>
 #include "2D/Shape2D.h"
-#include "2D/Triangle2D.h"
-//#include "2D/Quad2D.hpp"
-//#include "2D/Circle2D.hpp"
-//#include "2D/Polygon2D.hpp"
 
 enum class ShapeType {
     Triangle,

@@ -249,6 +249,30 @@ src/core/utils/Logger.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/BennieEngine3D.dir/build.make CMakeFiles/BennieEngine3D.dir/src/core/utils/Logger.cpp.s
 .PHONY : src/core/utils/Logger.cpp.s
 
+src/graphics/Camera2D.o: src/graphics/Camera2D.cpp.o
+.PHONY : src/graphics/Camera2D.o
+
+# target to build an object file
+src/graphics/Camera2D.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/BennieEngine3D.dir/build.make CMakeFiles/BennieEngine3D.dir/src/graphics/Camera2D.cpp.o
+.PHONY : src/graphics/Camera2D.cpp.o
+
+src/graphics/Camera2D.i: src/graphics/Camera2D.cpp.i
+.PHONY : src/graphics/Camera2D.i
+
+# target to preprocess a source file
+src/graphics/Camera2D.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/BennieEngine3D.dir/build.make CMakeFiles/BennieEngine3D.dir/src/graphics/Camera2D.cpp.i
+.PHONY : src/graphics/Camera2D.cpp.i
+
+src/graphics/Camera2D.s: src/graphics/Camera2D.cpp.s
+.PHONY : src/graphics/Camera2D.s
+
+# target to generate assembly for a file
+src/graphics/Camera2D.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/BennieEngine3D.dir/build.make CMakeFiles/BennieEngine3D.dir/src/graphics/Camera2D.cpp.s
+.PHONY : src/graphics/Camera2D.cpp.s
+
 src/graphics/Renderer.o: src/graphics/Renderer.cpp.o
 .PHONY : src/graphics/Renderer.o
 
@@ -296,6 +320,78 @@ src/graphics/Shader.s: src/graphics/Shader.cpp.s
 src/graphics/Shader.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/BennieEngine3D.dir/build.make CMakeFiles/BennieEngine3D.dir/src/graphics/Shader.cpp.s
 .PHONY : src/graphics/Shader.cpp.s
+
+src/graphics/Shapes/2D/Circle2D.o: src/graphics/Shapes/2D/Circle2D.cpp.o
+.PHONY : src/graphics/Shapes/2D/Circle2D.o
+
+# target to build an object file
+src/graphics/Shapes/2D/Circle2D.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/BennieEngine3D.dir/build.make CMakeFiles/BennieEngine3D.dir/src/graphics/Shapes/2D/Circle2D.cpp.o
+.PHONY : src/graphics/Shapes/2D/Circle2D.cpp.o
+
+src/graphics/Shapes/2D/Circle2D.i: src/graphics/Shapes/2D/Circle2D.cpp.i
+.PHONY : src/graphics/Shapes/2D/Circle2D.i
+
+# target to preprocess a source file
+src/graphics/Shapes/2D/Circle2D.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/BennieEngine3D.dir/build.make CMakeFiles/BennieEngine3D.dir/src/graphics/Shapes/2D/Circle2D.cpp.i
+.PHONY : src/graphics/Shapes/2D/Circle2D.cpp.i
+
+src/graphics/Shapes/2D/Circle2D.s: src/graphics/Shapes/2D/Circle2D.cpp.s
+.PHONY : src/graphics/Shapes/2D/Circle2D.s
+
+# target to generate assembly for a file
+src/graphics/Shapes/2D/Circle2D.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/BennieEngine3D.dir/build.make CMakeFiles/BennieEngine3D.dir/src/graphics/Shapes/2D/Circle2D.cpp.s
+.PHONY : src/graphics/Shapes/2D/Circle2D.cpp.s
+
+src/graphics/Shapes/2D/Polygon2D.o: src/graphics/Shapes/2D/Polygon2D.cpp.o
+.PHONY : src/graphics/Shapes/2D/Polygon2D.o
+
+# target to build an object file
+src/graphics/Shapes/2D/Polygon2D.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/BennieEngine3D.dir/build.make CMakeFiles/BennieEngine3D.dir/src/graphics/Shapes/2D/Polygon2D.cpp.o
+.PHONY : src/graphics/Shapes/2D/Polygon2D.cpp.o
+
+src/graphics/Shapes/2D/Polygon2D.i: src/graphics/Shapes/2D/Polygon2D.cpp.i
+.PHONY : src/graphics/Shapes/2D/Polygon2D.i
+
+# target to preprocess a source file
+src/graphics/Shapes/2D/Polygon2D.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/BennieEngine3D.dir/build.make CMakeFiles/BennieEngine3D.dir/src/graphics/Shapes/2D/Polygon2D.cpp.i
+.PHONY : src/graphics/Shapes/2D/Polygon2D.cpp.i
+
+src/graphics/Shapes/2D/Polygon2D.s: src/graphics/Shapes/2D/Polygon2D.cpp.s
+.PHONY : src/graphics/Shapes/2D/Polygon2D.s
+
+# target to generate assembly for a file
+src/graphics/Shapes/2D/Polygon2D.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/BennieEngine3D.dir/build.make CMakeFiles/BennieEngine3D.dir/src/graphics/Shapes/2D/Polygon2D.cpp.s
+.PHONY : src/graphics/Shapes/2D/Polygon2D.cpp.s
+
+src/graphics/Shapes/2D/Quad2D.o: src/graphics/Shapes/2D/Quad2D.cpp.o
+.PHONY : src/graphics/Shapes/2D/Quad2D.o
+
+# target to build an object file
+src/graphics/Shapes/2D/Quad2D.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/BennieEngine3D.dir/build.make CMakeFiles/BennieEngine3D.dir/src/graphics/Shapes/2D/Quad2D.cpp.o
+.PHONY : src/graphics/Shapes/2D/Quad2D.cpp.o
+
+src/graphics/Shapes/2D/Quad2D.i: src/graphics/Shapes/2D/Quad2D.cpp.i
+.PHONY : src/graphics/Shapes/2D/Quad2D.i
+
+# target to preprocess a source file
+src/graphics/Shapes/2D/Quad2D.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/BennieEngine3D.dir/build.make CMakeFiles/BennieEngine3D.dir/src/graphics/Shapes/2D/Quad2D.cpp.i
+.PHONY : src/graphics/Shapes/2D/Quad2D.cpp.i
+
+src/graphics/Shapes/2D/Quad2D.s: src/graphics/Shapes/2D/Quad2D.cpp.s
+.PHONY : src/graphics/Shapes/2D/Quad2D.s
+
+# target to generate assembly for a file
+src/graphics/Shapes/2D/Quad2D.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/BennieEngine3D.dir/build.make CMakeFiles/BennieEngine3D.dir/src/graphics/Shapes/2D/Quad2D.cpp.s
+.PHONY : src/graphics/Shapes/2D/Quad2D.cpp.s
 
 src/graphics/Shapes/2D/Triangle2D.o: src/graphics/Shapes/2D/Triangle2D.cpp.o
 .PHONY : src/graphics/Shapes/2D/Triangle2D.o
@@ -393,12 +489,24 @@ help:
 	@echo "... src/core/utils/Logger.o"
 	@echo "... src/core/utils/Logger.i"
 	@echo "... src/core/utils/Logger.s"
+	@echo "... src/graphics/Camera2D.o"
+	@echo "... src/graphics/Camera2D.i"
+	@echo "... src/graphics/Camera2D.s"
 	@echo "... src/graphics/Renderer.o"
 	@echo "... src/graphics/Renderer.i"
 	@echo "... src/graphics/Renderer.s"
 	@echo "... src/graphics/Shader.o"
 	@echo "... src/graphics/Shader.i"
 	@echo "... src/graphics/Shader.s"
+	@echo "... src/graphics/Shapes/2D/Circle2D.o"
+	@echo "... src/graphics/Shapes/2D/Circle2D.i"
+	@echo "... src/graphics/Shapes/2D/Circle2D.s"
+	@echo "... src/graphics/Shapes/2D/Polygon2D.o"
+	@echo "... src/graphics/Shapes/2D/Polygon2D.i"
+	@echo "... src/graphics/Shapes/2D/Polygon2D.s"
+	@echo "... src/graphics/Shapes/2D/Quad2D.o"
+	@echo "... src/graphics/Shapes/2D/Quad2D.i"
+	@echo "... src/graphics/Shapes/2D/Quad2D.s"
 	@echo "... src/graphics/Shapes/2D/Triangle2D.o"
 	@echo "... src/graphics/Shapes/2D/Triangle2D.i"
 	@echo "... src/graphics/Shapes/2D/Triangle2D.s"

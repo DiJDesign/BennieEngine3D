@@ -2,6 +2,8 @@
 #include <fstream>
 #include <sstream>
 #include <iostream>
+#include <glm/gtc/type_ptr.hpp>
+#include "../core/utils/Logger.h"
 
 Shader::Shader() : programID(0) {}
 
@@ -55,4 +57,29 @@ GLuint Shader::compileShader(const std::string& source, GLenum type) {
     }
 
     return shader;
+}
+
+int Shader::getUniformLocation(const std::string& name) const {
+    int location = glGetUniformLocation(programID, name.c_str());
+    if (location == -1) {
+        Logger::get().logf(LogLevel::Warning, "Uniform not found: ", name);
+    }
+    return location;
+}
+
+
+void Shader::setMat4(const std::string& name, const glm::mat4& matrix) const {
+    glUniformMatrix4fv(getUniformLocation(name), 1, GL_FALSE, glm::value_ptr(matrix));
+}
+
+void Shader::setVec2(const std::string& name, const glm::vec2& vec) const {
+    glUniformMatrix2fv(getUniformLocation(name), 1, GL_FALSE, glm::value_ptr(vec));
+}
+
+void Shader::setVec3(const std::string& name, const glm::vec3& vec) const {
+    glUniformMatrix3fv(getUniformLocation(name), 1, GL_FALSE, glm::value_ptr(vec));
+}
+
+void Shader::setFloat(const std::string& name, const float& value) const {
+    glUniform1f(getUniformLocation(name), value);
 }
