@@ -2,11 +2,14 @@ BennieEngine3D: \
   /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/Scrt1.o \
   /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/crti.o \
   /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/crtbeginS.o \
+  CMakeFiles/BennieEngine3D.dir/src/ECS/GameObject.cpp.o \
   CMakeFiles/BennieEngine3D.dir/src/core/Engine.cpp.o \
+  CMakeFiles/BennieEngine3D.dir/src/core/Scene.cpp.o \
   CMakeFiles/BennieEngine3D.dir/src/core/Window.cpp.o \
   CMakeFiles/BennieEngine3D.dir/src/graphics/Renderer.cpp.o \
   CMakeFiles/BennieEngine3D.dir/src/graphics/Shader.cpp.o \
   CMakeFiles/BennieEngine3D.dir/src/graphics/Shapes/2D/Triangle2D.cpp.o \
+  CMakeFiles/BennieEngine3D.dir/src/graphics/Shapes/ShapeRegistry.cpp.o \
   CMakeFiles/BennieEngine3D.dir/src/main.cpp.o \
   /usr/lib/libSDL2main.a \
   /usr/lib/libSDL2-2.0.so.0.3200.56 \
@@ -63,7 +66,11 @@ BennieEngine3D: \
 
 /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/crtbeginS.o:
 
+CMakeFiles/BennieEngine3D.dir/src/ECS/GameObject.cpp.o:
+
 CMakeFiles/BennieEngine3D.dir/src/core/Engine.cpp.o:
+
+CMakeFiles/BennieEngine3D.dir/src/core/Scene.cpp.o:
 
 CMakeFiles/BennieEngine3D.dir/src/core/Window.cpp.o:
 
@@ -72,6 +79,8 @@ CMakeFiles/BennieEngine3D.dir/src/graphics/Renderer.cpp.o:
 CMakeFiles/BennieEngine3D.dir/src/graphics/Shader.cpp.o:
 
 CMakeFiles/BennieEngine3D.dir/src/graphics/Shapes/2D/Triangle2D.cpp.o:
+
+CMakeFiles/BennieEngine3D.dir/src/graphics/Shapes/ShapeRegistry.cpp.o:
 
 CMakeFiles/BennieEngine3D.dir/src/main.cpp.o:
 

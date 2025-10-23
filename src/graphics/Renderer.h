@@ -6,7 +6,8 @@ class Renderer {
 public:
     void setShader(Shader* shader);
     void draw(Shape2D* shape);
-
+    
+    Shader* getShader() const { return activeShader; }
 private:
     Shader* activeShader = nullptr;
 };

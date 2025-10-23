@@ -129,6 +129,30 @@ BennieEngine3D/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/BennieEngine3D.dir/build.make CMakeFiles/BennieEngine3D.dir/build
 .PHONY : BennieEngine3D/fast
 
+src/ECS/GameObject.o: src/ECS/GameObject.cpp.o
+.PHONY : src/ECS/GameObject.o
+
+# target to build an object file
+src/ECS/GameObject.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/BennieEngine3D.dir/build.make CMakeFiles/BennieEngine3D.dir/src/ECS/GameObject.cpp.o
+.PHONY : src/ECS/GameObject.cpp.o
+
+src/ECS/GameObject.i: src/ECS/GameObject.cpp.i
+.PHONY : src/ECS/GameObject.i
+
+# target to preprocess a source file
+src/ECS/GameObject.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/BennieEngine3D.dir/build.make CMakeFiles/BennieEngine3D.dir/src/ECS/GameObject.cpp.i
+.PHONY : src/ECS/GameObject.cpp.i
+
+src/ECS/GameObject.s: src/ECS/GameObject.cpp.s
+.PHONY : src/ECS/GameObject.s
+
+# target to generate assembly for a file
+src/ECS/GameObject.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/BennieEngine3D.dir/build.make CMakeFiles/BennieEngine3D.dir/src/ECS/GameObject.cpp.s
+.PHONY : src/ECS/GameObject.cpp.s
+
 src/core/Engine.o: src/core/Engine.cpp.o
 .PHONY : src/core/Engine.o
 
@@ -152,6 +176,30 @@ src/core/Engine.s: src/core/Engine.cpp.s
 src/core/Engine.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/BennieEngine3D.dir/build.make CMakeFiles/BennieEngine3D.dir/src/core/Engine.cpp.s
 .PHONY : src/core/Engine.cpp.s
+
+src/core/Scene.o: src/core/Scene.cpp.o
+.PHONY : src/core/Scene.o
+
+# target to build an object file
+src/core/Scene.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/BennieEngine3D.dir/build.make CMakeFiles/BennieEngine3D.dir/src/core/Scene.cpp.o
+.PHONY : src/core/Scene.cpp.o
+
+src/core/Scene.i: src/core/Scene.cpp.i
+.PHONY : src/core/Scene.i
+
+# target to preprocess a source file
+src/core/Scene.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/BennieEngine3D.dir/build.make CMakeFiles/BennieEngine3D.dir/src/core/Scene.cpp.i
+.PHONY : src/core/Scene.cpp.i
+
+src/core/Scene.s: src/core/Scene.cpp.s
+.PHONY : src/core/Scene.s
+
+# target to generate assembly for a file
+src/core/Scene.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/BennieEngine3D.dir/build.make CMakeFiles/BennieEngine3D.dir/src/core/Scene.cpp.s
+.PHONY : src/core/Scene.cpp.s
 
 src/core/Window.o: src/core/Window.cpp.o
 .PHONY : src/core/Window.o
@@ -249,6 +297,30 @@ src/graphics/Shapes/2D/Triangle2D.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/BennieEngine3D.dir/build.make CMakeFiles/BennieEngine3D.dir/src/graphics/Shapes/2D/Triangle2D.cpp.s
 .PHONY : src/graphics/Shapes/2D/Triangle2D.cpp.s
 
+src/graphics/Shapes/ShapeRegistry.o: src/graphics/Shapes/ShapeRegistry.cpp.o
+.PHONY : src/graphics/Shapes/ShapeRegistry.o
+
+# target to build an object file
+src/graphics/Shapes/ShapeRegistry.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/BennieEngine3D.dir/build.make CMakeFiles/BennieEngine3D.dir/src/graphics/Shapes/ShapeRegistry.cpp.o
+.PHONY : src/graphics/Shapes/ShapeRegistry.cpp.o
+
+src/graphics/Shapes/ShapeRegistry.i: src/graphics/Shapes/ShapeRegistry.cpp.i
+.PHONY : src/graphics/Shapes/ShapeRegistry.i
+
+# target to preprocess a source file
+src/graphics/Shapes/ShapeRegistry.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/BennieEngine3D.dir/build.make CMakeFiles/BennieEngine3D.dir/src/graphics/Shapes/ShapeRegistry.cpp.i
+.PHONY : src/graphics/Shapes/ShapeRegistry.cpp.i
+
+src/graphics/Shapes/ShapeRegistry.s: src/graphics/Shapes/ShapeRegistry.cpp.s
+.PHONY : src/graphics/Shapes/ShapeRegistry.s
+
+# target to generate assembly for a file
+src/graphics/Shapes/ShapeRegistry.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/BennieEngine3D.dir/build.make CMakeFiles/BennieEngine3D.dir/src/graphics/Shapes/ShapeRegistry.cpp.s
+.PHONY : src/graphics/Shapes/ShapeRegistry.cpp.s
+
 src/main.o: src/main.cpp.o
 .PHONY : src/main.o
 
@@ -282,9 +354,15 @@ help:
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
 	@echo "... BennieEngine3D"
+	@echo "... src/ECS/GameObject.o"
+	@echo "... src/ECS/GameObject.i"
+	@echo "... src/ECS/GameObject.s"
 	@echo "... src/core/Engine.o"
 	@echo "... src/core/Engine.i"
 	@echo "... src/core/Engine.s"
+	@echo "... src/core/Scene.o"
+	@echo "... src/core/Scene.i"
+	@echo "... src/core/Scene.s"
 	@echo "... src/core/Window.o"
 	@echo "... src/core/Window.i"
 	@echo "... src/core/Window.s"
@@ -297,6 +375,9 @@ help:
 	@echo "... src/graphics/Shapes/2D/Triangle2D.o"
 	@echo "... src/graphics/Shapes/2D/Triangle2D.i"
 	@echo "... src/graphics/Shapes/2D/Triangle2D.s"
+	@echo "... src/graphics/Shapes/ShapeRegistry.o"
+	@echo "... src/graphics/Shapes/ShapeRegistry.i"
+	@echo "... src/graphics/Shapes/ShapeRegistry.s"
 	@echo "... src/main.o"
 	@echo "... src/main.i"
 	@echo "... src/main.s"

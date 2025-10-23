@@ -1,9 +1,21 @@
 [
 {
   "directory": "/home/cindy/devprojs/BennieEngine3D/build",
+  "command": "/usr/bin/c++  -I/home/cindy/devprojs/BennieEngine3D/include -isystem /usr/include/SDL2 -std=gnu++20 -o CMakeFiles/BennieEngine3D.dir/src/ECS/GameObject.cpp.o -c /home/cindy/devprojs/BennieEngine3D/src/ECS/GameObject.cpp",
+  "file": "/home/cindy/devprojs/BennieEngine3D/src/ECS/GameObject.cpp",
+  "output": "CMakeFiles/BennieEngine3D.dir/src/ECS/GameObject.cpp.o"
+},
+{
+  "directory": "/home/cindy/devprojs/BennieEngine3D/build",
   "command": "/usr/bin/c++  -I/home/cindy/devprojs/BennieEngine3D/include -isystem /usr/include/SDL2 -std=gnu++20 -o CMakeFiles/BennieEngine3D.dir/src/core/Engine.cpp.o -c /home/cindy/devprojs/BennieEngine3D/src/core/Engine.cpp",
   "file": "/home/cindy/devprojs/BennieEngine3D/src/core/Engine.cpp",
   "output": "CMakeFiles/BennieEngine3D.dir/src/core/Engine.cpp.o"
+},
+{
+  "directory": "/home/cindy/devprojs/BennieEngine3D/build",
+  "command": "/usr/bin/c++  -I/home/cindy/devprojs/BennieEngine3D/include -isystem /usr/include/SDL2 -std=gnu++20 -o CMakeFiles/BennieEngine3D.dir/src/core/Scene.cpp.o -c /home/cindy/devprojs/BennieEngine3D/src/core/Scene.cpp",
+  "file": "/home/cindy/devprojs/BennieEngine3D/src/core/Scene.cpp",
+  "output": "CMakeFiles/BennieEngine3D.dir/src/core/Scene.cpp.o"
 },
 {
   "directory": "/home/cindy/devprojs/BennieEngine3D/build",
@@ -28,6 +40,12 @@
   "command": "/usr/bin/c++  -I/home/cindy/devprojs/BennieEngine3D/include -isystem /usr/include/SDL2 -std=gnu++20 -o CMakeFiles/BennieEngine3D.dir/src/graphics/Shapes/2D/Triangle2D.cpp.o -c /home/cindy/devprojs/BennieEngine3D/src/graphics/Shapes/2D/Triangle2D.cpp",
   "file": "/home/cindy/devprojs/BennieEngine3D/src/graphics/Shapes/2D/Triangle2D.cpp",
   "output": "CMakeFiles/BennieEngine3D.dir/src/graphics/Shapes/2D/Triangle2D.cpp.o"
+},
+{
+  "directory": "/home/cindy/devprojs/BennieEngine3D/build",
+  "command": "/usr/bin/c++  -I/home/cindy/devprojs/BennieEngine3D/include -isystem /usr/include/SDL2 -std=gnu++20 -o CMakeFiles/BennieEngine3D.dir/src/graphics/Shapes/ShapeRegistry.cpp.o -c /home/cindy/devprojs/BennieEngine3D/src/graphics/Shapes/ShapeRegistry.cpp",
+  "file": "/home/cindy/devprojs/BennieEngine3D/src/graphics/Shapes/ShapeRegistry.cpp",
+  "output": "CMakeFiles/BennieEngine3D.dir/src/graphics/Shapes/ShapeRegistry.cpp.o"
 },
 {
   "directory": "/home/cindy/devprojs/BennieEngine3D/build",
