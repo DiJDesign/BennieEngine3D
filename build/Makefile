@@ -225,6 +225,30 @@ src/core/Window.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/BennieEngine3D.dir/build.make CMakeFiles/BennieEngine3D.dir/src/core/Window.cpp.s
 .PHONY : src/core/Window.cpp.s
 
+src/core/utils/Logger.o: src/core/utils/Logger.cpp.o
+.PHONY : src/core/utils/Logger.o
+
+# target to build an object file
+src/core/utils/Logger.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/BennieEngine3D.dir/build.make CMakeFiles/BennieEngine3D.dir/src/core/utils/Logger.cpp.o
+.PHONY : src/core/utils/Logger.cpp.o
+
+src/core/utils/Logger.i: src/core/utils/Logger.cpp.i
+.PHONY : src/core/utils/Logger.i
+
+# target to preprocess a source file
+src/core/utils/Logger.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/BennieEngine3D.dir/build.make CMakeFiles/BennieEngine3D.dir/src/core/utils/Logger.cpp.i
+.PHONY : src/core/utils/Logger.cpp.i
+
+src/core/utils/Logger.s: src/core/utils/Logger.cpp.s
+.PHONY : src/core/utils/Logger.s
+
+# target to generate assembly for a file
+src/core/utils/Logger.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/BennieEngine3D.dir/build.make CMakeFiles/BennieEngine3D.dir/src/core/utils/Logger.cpp.s
+.PHONY : src/core/utils/Logger.cpp.s
+
 src/graphics/Renderer.o: src/graphics/Renderer.cpp.o
 .PHONY : src/graphics/Renderer.o
 
@@ -366,6 +390,9 @@ help:
 	@echo "... src/core/Window.o"
 	@echo "... src/core/Window.i"
 	@echo "... src/core/Window.s"
+	@echo "... src/core/utils/Logger.o"
+	@echo "... src/core/utils/Logger.i"
+	@echo "... src/core/utils/Logger.s"
 	@echo "... src/graphics/Renderer.o"
 	@echo "... src/graphics/Renderer.i"
 	@echo "... src/graphics/Renderer.s"

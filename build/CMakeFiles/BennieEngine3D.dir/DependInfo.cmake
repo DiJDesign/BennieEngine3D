@@ -12,6 +12,7 @@ set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/home/cindy/devprojs/BennieEngine3D/src/core/Engine.cpp" "CMakeFiles/BennieEngine3D.dir/src/core/Engine.cpp.o" "gcc" "CMakeFiles/BennieEngine3D.dir/src/core/Engine.cpp.o.d"
   "/home/cindy/devprojs/BennieEngine3D/src/core/Scene.cpp" "CMakeFiles/BennieEngine3D.dir/src/core/Scene.cpp.o" "gcc" "CMakeFiles/BennieEngine3D.dir/src/core/Scene.cpp.o.d"
   "/home/cindy/devprojs/BennieEngine3D/src/core/Window.cpp" "CMakeFiles/BennieEngine3D.dir/src/core/Window.cpp.o" "gcc" "CMakeFiles/BennieEngine3D.dir/src/core/Window.cpp.o.d"
+  "/home/cindy/devprojs/BennieEngine3D/src/core/utils/Logger.cpp" "CMakeFiles/BennieEngine3D.dir/src/core/utils/Logger.cpp.o" "gcc" "CMakeFiles/BennieEngine3D.dir/src/core/utils/Logger.cpp.o.d"
   "/home/cindy/devprojs/BennieEngine3D/src/graphics/Renderer.cpp" "CMakeFiles/BennieEngine3D.dir/src/graphics/Renderer.cpp.o" "gcc" "CMakeFiles/BennieEngine3D.dir/src/graphics/Renderer.cpp.o.d"
   "/home/cindy/devprojs/BennieEngine3D/src/graphics/Shader.cpp" "CMakeFiles/BennieEngine3D.dir/src/graphics/Shader.cpp.o" "gcc" "CMakeFiles/BennieEngine3D.dir/src/graphics/Shader.cpp.o.d"
   "/home/cindy/devprojs/BennieEngine3D/src/graphics/Shapes/2D/Triangle2D.cpp" "CMakeFiles/BennieEngine3D.dir/src/graphics/Shapes/2D/Triangle2D.cpp.o" "gcc" "CMakeFiles/BennieEngine3D.dir/src/graphics/Shapes/2D/Triangle2D.cpp.o.d"

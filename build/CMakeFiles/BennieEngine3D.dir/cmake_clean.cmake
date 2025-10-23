@@ -10,6 +10,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/BennieEngine3D.dir/src/core/Scene.cpp.o.d"
   "CMakeFiles/BennieEngine3D.dir/src/core/Window.cpp.o"
   "CMakeFiles/BennieEngine3D.dir/src/core/Window.cpp.o.d"
+  "CMakeFiles/BennieEngine3D.dir/src/core/utils/Logger.cpp.o"
+  "CMakeFiles/BennieEngine3D.dir/src/core/utils/Logger.cpp.o.d"
   "CMakeFiles/BennieEngine3D.dir/src/graphics/Renderer.cpp.o"
   "CMakeFiles/BennieEngine3D.dir/src/graphics/Renderer.cpp.o.d"
   "CMakeFiles/BennieEngine3D.dir/src/graphics/Shader.cpp.o"

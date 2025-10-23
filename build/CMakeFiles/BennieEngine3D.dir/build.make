@@ -128,10 +128,24 @@ CMakeFiles/BennieEngine3D.dir/src/core/Window.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/BennieEngine3D.dir/src/core/Window.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/cindy/devprojs/BennieEngine3D/src/core/Window.cpp -o CMakeFiles/BennieEngine3D.dir/src/core/Window.cpp.s
 
+CMakeFiles/BennieEngine3D.dir/src/core/utils/Logger.cpp.o: CMakeFiles/BennieEngine3D.dir/flags.make
+CMakeFiles/BennieEngine3D.dir/src/core/utils/Logger.cpp.o: /home/cindy/devprojs/BennieEngine3D/src/core/utils/Logger.cpp
+CMakeFiles/BennieEngine3D.dir/src/core/utils/Logger.cpp.o: CMakeFiles/BennieEngine3D.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/cindy/devprojs/BennieEngine3D/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/BennieEngine3D.dir/src/core/utils/Logger.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BennieEngine3D.dir/src/core/utils/Logger.cpp.o -MF CMakeFiles/BennieEngine3D.dir/src/core/utils/Logger.cpp.o.d -o CMakeFiles/BennieEngine3D.dir/src/core/utils/Logger.cpp.o -c /home/cindy/devprojs/BennieEngine3D/src/core/utils/Logger.cpp
+
+CMakeFiles/BennieEngine3D.dir/src/core/utils/Logger.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/BennieEngine3D.dir/src/core/utils/Logger.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/cindy/devprojs/BennieEngine3D/src/core/utils/Logger.cpp > CMakeFiles/BennieEngine3D.dir/src/core/utils/Logger.cpp.i
+
+CMakeFiles/BennieEngine3D.dir/src/core/utils/Logger.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/BennieEngine3D.dir/src/core/utils/Logger.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/cindy/devprojs/BennieEngine3D/src/core/utils/Logger.cpp -o CMakeFiles/BennieEngine3D.dir/src/core/utils/Logger.cpp.s
+
 CMakeFiles/BennieEngine3D.dir/src/graphics/Renderer.cpp.o: CMakeFiles/BennieEngine3D.dir/flags.make
 CMakeFiles/BennieEngine3D.dir/src/graphics/Renderer.cpp.o: /home/cindy/devprojs/BennieEngine3D/src/graphics/Renderer.cpp
 CMakeFiles/BennieEngine3D.dir/src/graphics/Renderer.cpp.o: CMakeFiles/BennieEngine3D.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/cindy/devprojs/BennieEngine3D/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/BennieEngine3D.dir/src/graphics/Renderer.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/cindy/devprojs/BennieEngine3D/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/BennieEngine3D.dir/src/graphics/Renderer.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BennieEngine3D.dir/src/graphics/Renderer.cpp.o -MF CMakeFiles/BennieEngine3D.dir/src/graphics/Renderer.cpp.o.d -o CMakeFiles/BennieEngine3D.dir/src/graphics/Renderer.cpp.o -c /home/cindy/devprojs/BennieEngine3D/src/graphics/Renderer.cpp
 
 CMakeFiles/BennieEngine3D.dir/src/graphics/Renderer.cpp.i: cmake_force
@@ -145,7 +159,7 @@ CMakeFiles/BennieEngine3D.dir/src/graphics/Renderer.cpp.s: cmake_force
 CMakeFiles/BennieEngine3D.dir/src/graphics/Shader.cpp.o: CMakeFiles/BennieEngine3D.dir/flags.make
 CMakeFiles/BennieEngine3D.dir/src/graphics/Shader.cpp.o: /home/cindy/devprojs/BennieEngine3D/src/graphics/Shader.cpp
 CMakeFiles/BennieEngine3D.dir/src/graphics/Shader.cpp.o: CMakeFiles/BennieEngine3D.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/cindy/devprojs/BennieEngine3D/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/BennieEngine3D.dir/src/graphics/Shader.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/cindy/devprojs/BennieEngine3D/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/BennieEngine3D.dir/src/graphics/Shader.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BennieEngine3D.dir/src/graphics/Shader.cpp.o -MF CMakeFiles/BennieEngine3D.dir/src/graphics/Shader.cpp.o.d -o CMakeFiles/BennieEngine3D.dir/src/graphics/Shader.cpp.o -c /home/cindy/devprojs/BennieEngine3D/src/graphics/Shader.cpp
 
 CMakeFiles/BennieEngine3D.dir/src/graphics/Shader.cpp.i: cmake_force
@@ -159,7 +173,7 @@ CMakeFiles/BennieEngine3D.dir/src/graphics/Shader.cpp.s: cmake_force
 CMakeFiles/BennieEngine3D.dir/src/graphics/Shapes/2D/Triangle2D.cpp.o: CMakeFiles/BennieEngine3D.dir/flags.make
 CMakeFiles/BennieEngine3D.dir/src/graphics/Shapes/2D/Triangle2D.cpp.o: /home/cindy/devprojs/BennieEngine3D/src/graphics/Shapes/2D/Triangle2D.cpp
 CMakeFiles/BennieEngine3D.dir/src/graphics/Shapes/2D/Triangle2D.cpp.o: CMakeFiles/BennieEngine3D.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/cindy/devprojs/BennieEngine3D/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/BennieEngine3D.dir/src/graphics/Shapes/2D/Triangle2D.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/cindy/devprojs/BennieEngine3D/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/BennieEngine3D.dir/src/graphics/Shapes/2D/Triangle2D.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BennieEngine3D.dir/src/graphics/Shapes/2D/Triangle2D.cpp.o -MF CMakeFiles/BennieEngine3D.dir/src/graphics/Shapes/2D/Triangle2D.cpp.o.d -o CMakeFiles/BennieEngine3D.dir/src/graphics/Shapes/2D/Triangle2D.cpp.o -c /home/cindy/devprojs/BennieEngine3D/src/graphics/Shapes/2D/Triangle2D.cpp
 
 CMakeFiles/BennieEngine3D.dir/src/graphics/Shapes/2D/Triangle2D.cpp.i: cmake_force
@@ -173,7 +187,7 @@ CMakeFiles/BennieEngine3D.dir/src/graphics/Shapes/2D/Triangle2D.cpp.s: cmake_for
 CMakeFiles/BennieEngine3D.dir/src/graphics/Shapes/ShapeRegistry.cpp.o: CMakeFiles/BennieEngine3D.dir/flags.make
 CMakeFiles/BennieEngine3D.dir/src/graphics/Shapes/ShapeRegistry.cpp.o: /home/cindy/devprojs/BennieEngine3D/src/graphics/Shapes/ShapeRegistry.cpp
 CMakeFiles/BennieEngine3D.dir/src/graphics/Shapes/ShapeRegistry.cpp.o: CMakeFiles/BennieEngine3D.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/cindy/devprojs/BennieEngine3D/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/BennieEngine3D.dir/src/graphics/Shapes/ShapeRegistry.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/cindy/devprojs/BennieEngine3D/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/BennieEngine3D.dir/src/graphics/Shapes/ShapeRegistry.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BennieEngine3D.dir/src/graphics/Shapes/ShapeRegistry.cpp.o -MF CMakeFiles/BennieEngine3D.dir/src/graphics/Shapes/ShapeRegistry.cpp.o.d -o CMakeFiles/BennieEngine3D.dir/src/graphics/Shapes/ShapeRegistry.cpp.o -c /home/cindy/devprojs/BennieEngine3D/src/graphics/Shapes/ShapeRegistry.cpp
 
 CMakeFiles/BennieEngine3D.dir/src/graphics/Shapes/ShapeRegistry.cpp.i: cmake_force
@@ -187,7 +201,7 @@ CMakeFiles/BennieEngine3D.dir/src/graphics/Shapes/ShapeRegistry.cpp.s: cmake_for
 CMakeFiles/BennieEngine3D.dir/src/main.cpp.o: CMakeFiles/BennieEngine3D.dir/flags.make
 CMakeFiles/BennieEngine3D.dir/src/main.cpp.o: /home/cindy/devprojs/BennieEngine3D/src/main.cpp
 CMakeFiles/BennieEngine3D.dir/src/main.cpp.o: CMakeFiles/BennieEngine3D.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/cindy/devprojs/BennieEngine3D/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/BennieEngine3D.dir/src/main.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/cindy/devprojs/BennieEngine3D/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/BennieEngine3D.dir/src/main.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BennieEngine3D.dir/src/main.cpp.o -MF CMakeFiles/BennieEngine3D.dir/src/main.cpp.o.d -o CMakeFiles/BennieEngine3D.dir/src/main.cpp.o -c /home/cindy/devprojs/BennieEngine3D/src/main.cpp
 
 CMakeFiles/BennieEngine3D.dir/src/main.cpp.i: cmake_force
@@ -204,6 +218,7 @@ BennieEngine3D_OBJECTS = \
 "CMakeFiles/BennieEngine3D.dir/src/core/Engine.cpp.o" \
 "CMakeFiles/BennieEngine3D.dir/src/core/Scene.cpp.o" \
 "CMakeFiles/BennieEngine3D.dir/src/core/Window.cpp.o" \
+"CMakeFiles/BennieEngine3D.dir/src/core/utils/Logger.cpp.o" \
 "CMakeFiles/BennieEngine3D.dir/src/graphics/Renderer.cpp.o" \
 "CMakeFiles/BennieEngine3D.dir/src/graphics/Shader.cpp.o" \
 "CMakeFiles/BennieEngine3D.dir/src/graphics/Shapes/2D/Triangle2D.cpp.o" \
@@ -217,6 +232,7 @@ BennieEngine3D: CMakeFiles/BennieEngine3D.dir/src/ECS/GameObject.cpp.o
 BennieEngine3D: CMakeFiles/BennieEngine3D.dir/src/core/Engine.cpp.o
 BennieEngine3D: CMakeFiles/BennieEngine3D.dir/src/core/Scene.cpp.o
 BennieEngine3D: CMakeFiles/BennieEngine3D.dir/src/core/Window.cpp.o
+BennieEngine3D: CMakeFiles/BennieEngine3D.dir/src/core/utils/Logger.cpp.o
 BennieEngine3D: CMakeFiles/BennieEngine3D.dir/src/graphics/Renderer.cpp.o
 BennieEngine3D: CMakeFiles/BennieEngine3D.dir/src/graphics/Shader.cpp.o
 BennieEngine3D: CMakeFiles/BennieEngine3D.dir/src/graphics/Shapes/2D/Triangle2D.cpp.o
@@ -232,7 +248,7 @@ BennieEngine3D: /usr/lib/libGLU.so
 BennieEngine3D: /usr/lib/libGLEW.so
 BennieEngine3D: /home/cindy/devprojs/BennieEngine3D/lib/libJolt.a
 BennieEngine3D: CMakeFiles/BennieEngine3D.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/cindy/devprojs/BennieEngine3D/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Linking CXX executable BennieEngine3D"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/cindy/devprojs/BennieEngine3D/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Linking CXX executable BennieEngine3D"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/BennieEngine3D.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

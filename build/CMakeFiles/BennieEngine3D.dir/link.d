@@ -6,6 +6,7 @@ BennieEngine3D: \
   CMakeFiles/BennieEngine3D.dir/src/core/Engine.cpp.o \
   CMakeFiles/BennieEngine3D.dir/src/core/Scene.cpp.o \
   CMakeFiles/BennieEngine3D.dir/src/core/Window.cpp.o \
+  CMakeFiles/BennieEngine3D.dir/src/core/utils/Logger.cpp.o \
   CMakeFiles/BennieEngine3D.dir/src/graphics/Renderer.cpp.o \
   CMakeFiles/BennieEngine3D.dir/src/graphics/Shader.cpp.o \
   CMakeFiles/BennieEngine3D.dir/src/graphics/Shapes/2D/Triangle2D.cpp.o \
@@ -73,6 +74,8 @@ CMakeFiles/BennieEngine3D.dir/src/core/Engine.cpp.o:
 CMakeFiles/BennieEngine3D.dir/src/core/Scene.cpp.o:
 
 CMakeFiles/BennieEngine3D.dir/src/core/Window.cpp.o:
+
+CMakeFiles/BennieEngine3D.dir/src/core/utils/Logger.cpp.o:
 
 CMakeFiles/BennieEngine3D.dir/src/graphics/Renderer.cpp.o:
 

@@ -2,8 +2,16 @@
 #include "../ECS/GameObject.h"
 #include "../ECS/Component.h"
 #include "../graphics/Shapes/ShapeRegistry.h"
+#include "utils/Logger.h"
+
+Engine& Engine::get() {
+    static Engine instance;
+    return instance;
+}
 
 Engine::Engine() : window(800, 600, "Bennie Engine 3D") {
+    Logger::get().log("Engine initialized");
+
     auto shader = std::make_shared<Shader>();
     shader->load("assets/shaders/tri.vert.glsl", "assets/shaders/tri.frag.glsl");
 

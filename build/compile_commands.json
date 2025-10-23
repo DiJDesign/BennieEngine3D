@@ -25,6 +25,12 @@
 },
 {
   "directory": "/home/cindy/devprojs/BennieEngine3D/build",
+  "command": "/usr/bin/c++  -I/home/cindy/devprojs/BennieEngine3D/include -isystem /usr/include/SDL2 -std=gnu++20 -o CMakeFiles/BennieEngine3D.dir/src/core/utils/Logger.cpp.o -c /home/cindy/devprojs/BennieEngine3D/src/core/utils/Logger.cpp",
+  "file": "/home/cindy/devprojs/BennieEngine3D/src/core/utils/Logger.cpp",
+  "output": "CMakeFiles/BennieEngine3D.dir/src/core/utils/Logger.cpp.o"
+},
+{
+  "directory": "/home/cindy/devprojs/BennieEngine3D/build",
   "command": "/usr/bin/c++  -I/home/cindy/devprojs/BennieEngine3D/include -isystem /usr/include/SDL2 -std=gnu++20 -o CMakeFiles/BennieEngine3D.dir/src/graphics/Renderer.cpp.o -c /home/cindy/devprojs/BennieEngine3D/src/graphics/Renderer.cpp",
   "file": "/home/cindy/devprojs/BennieEngine3D/src/graphics/Renderer.cpp",
   "output": "CMakeFiles/BennieEngine3D.dir/src/graphics/Renderer.cpp.o"

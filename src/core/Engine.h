@@ -5,11 +5,14 @@
 
 class Engine {
 public:
-    Engine();
-    ~Engine();
+    static Engine& get();
+
     void run();
 
 private:
+    Engine(); // private constructor
+    ~Engine();
+
     Window window;
     Renderer renderer;
     Scene scene;
